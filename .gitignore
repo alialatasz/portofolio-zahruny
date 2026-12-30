@@ -18,19 +18,29 @@
 # production
 /build
 
-# misc
+# misc & OS
 .DS_Store
+Thumbs.db
 *.pem
+*.key
 
-# debug
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# debug logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
+*.log
 
-# env files
-.env*.local
+# env & secrets (never commit these to GitHub)
 .env
+.env.*
+!.env.example
 
 # vercel
 .vercel
@@ -38,3 +48,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# auto-generated Next.js local AI guidance file
+AGENTS.md

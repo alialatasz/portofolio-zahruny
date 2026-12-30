@@ -4,6 +4,7 @@ import { portfolioData } from "@/data/portfolio";
 import { SwissMediaFrame } from "@/components/ui/SwissMediaFrame";
 import { LiveWibClock } from "@/components/ui/LiveWibClock";
 import { Reveal } from "@/components/ui/Reveal";
+import { DisciplineMarquee } from "@/components/ui/DisciplineMarquee";
 
 export function HeroSection() {
   const { personal } = portfolioData;
@@ -97,28 +98,8 @@ export function HeroSection() {
         </div>
       </div>
 
-      {/* Bottom Hybrid Discipline Strip: 4 cols desktop / 2x2 mobile */}
-      <div className="border-t border-[#D4D2CA] bg-[#ECEAE3]/60">
-        <div className="mx-auto grid max-w-[1440px] grid-cols-2 md:grid-cols-4">
-          {personal.disciplines.map((item, idx) => (
-            <div
-              key={item.index}
-              className={`flex items-center justify-between gap-2 px-4 py-3.5 sm:px-6 lg:px-10 font-mono text-[10px] sm:text-[11px] tracking-[0.09em] uppercase text-[#111111] ${
-                idx % 2 === 1 ? "border-l border-[#D4D2CA]" : ""
-              } ${
-                idx >= 2 ? "border-t border-[#D4D2CA] md:border-t-0" : ""
-              } ${
-                idx > 0 ? "md:border-l md:border-[#D4D2CA]" : ""
-              }`}
-            >
-              <span className="truncate font-medium">{item.label}</span>
-              <span className="shrink-0 text-[#575652] tabular-nums">
-                {item.index}
-              </span>
-            </div>
-          ))}
-        </div>
-      </div>
+      {/* Bottom Infinite Looping Discipline Marquee */}
+      <DisciplineMarquee items={personal.disciplines} />
     </section>
   );
 }
