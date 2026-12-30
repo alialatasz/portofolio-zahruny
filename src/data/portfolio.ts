@@ -160,7 +160,7 @@ export const portfolioData: PortfolioData = {
     displayName: "Fatimah Azzahra",
     brandMark: "FATIMAH AZZAHRA",
     indexYear: "/26—27",
-    role: "Creative Digital Strategist & Visual Storyteller",
+    role: "UI/UX Designer • Social Media Specialist • Digital Marketing • Visual Thinking & Storyteller",
     subtitle: "Brand, Packaging, UI/UX & Content — Digital Business",
     locationLabel: "BONDOWOSO, ID (UTC+7)",
     city: "Bondowoso",
@@ -177,19 +177,19 @@ export const portfolioData: PortfolioData = {
     socials: [
       {
         label: "LinkedIn",
-        handle: "fatimah-azzahra7",
+        handle: "Fatimah Azzahra",
         url: "https://www.linkedin.com/in/fatimah-azzahra7",
       },
       {
         label: "TikTok",
-        handle: "OOAZE.DIMSUM Feature",
-        url: "https://vt.tiktok.com/ZSGDmTJ9D/",
+        handle: "@zahrunyy.muchdorrr_",
+        url: "https://www.tiktok.com/@zahrunyy.muchdorrr_?_r=1&_t=ZS-9Ceo4Z0OYRZ",
       },
       // Optional future profile slots — leave empty string to hide cleanly
       {
         label: "Instagram",
-        handle: "@your-handle",
-        url: "",
+        handle: "@zahrunyy.muchdorrr_",
+        url: "https://www.instagram.com/zahrunyy.muchdorrr_/",
       },
     ],
     heroHeadline: "IDEAS SHAPED INTO VISUALS WITH A PULSE.",

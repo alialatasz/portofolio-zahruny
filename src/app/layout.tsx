@@ -25,7 +25,7 @@ const jetbrainsMono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: `${portfolioData.personal.fullName} — Creative Digital Strategist & Visual Storyteller`,
+    default: `${portfolioData.personal.fullName} — Design • Content Creation • Creative Direction • Visual Thinking`,
     template: `%s | ${portfolioData.personal.displayName}`,
   },
   description:
