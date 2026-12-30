@@ -1,0 +1,39 @@
+{
+  "name": "portofolio-zahruny",
+  "version": "1.0.0",
+  "description": "Swiss Minimalist personal portfolio website for Fatimah Azzahra Almuhdar — Creative Digital Strategist & Visual Storyteller.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alialatasz/portofolio-zahruny.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/alialatasz/portofolio-zahruny/issues"
+  },
+  "homepage": "https://github.com/alialatasz/portofolio-zahruny#readme",
+  "dependencies": {
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.97.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
+  }
+}
