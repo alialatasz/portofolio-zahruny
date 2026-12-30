@@ -1,8 +1,14 @@
 # Fatimah Azzahra Almuhdar — Personal Portfolio
 
+[![Live Portfolio](https://img.shields.io/badge/LIVE_DEMO-fatimah--azzahra--portofolio.vercel.app-1B3B8C?style=flat-square&labelColor=111111)](https://fatimah-azzahra-portofolio.vercel.app/)
+
 A custom-coded personal portfolio website designed strictly in the **Swiss Minimalist (International Typographic Style)** aesthetic—balancing disciplined architectural grids, visible `1px` hairlines, and upright neo-grotesque typography with the warm, sharp, detail-obsessed voice of a **Digital Business student and creative visual storyteller**.
 
 > "Turning everyday details, bold ideas, and endless references into work with a pulse."
+
+![Fatimah Azzahra Almuhdar Portfolio Preview](docs/preview.png)
+
+*Live preview: [fatimah-azzahra-portofolio.vercel.app](https://fatimah-azzahra-portofolio.vercel.app/)*
 
 ---
 
