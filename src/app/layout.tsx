@@ -72,7 +72,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable}`}>
-      <body className="min-h-screen bg-[#F6F5F0] text-[#111111] antialiased flex flex-col">
+      <body
+        suppressHydrationWarning
+        className="min-h-screen bg-[#F6F5F0] text-[#111111] antialiased flex flex-col"
+      >
         <a
           href="#main-content"
           className="visually-hidden fixed left-4 top-4 z-50 border border-[#111111] bg-[#1B3B8C] px-4 py-2 font-mono text-xs uppercase tracking-[0.08em] text-[#F6F5F0]"
